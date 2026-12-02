@@ -69,12 +69,13 @@ function sendProducts(req, res) {
 function sendProductById(req, res) {
   try {
     let id = req.params.id;
-    let product = products.find(prod => prod.id === id);
+    let product = products.find(prod => prod.id == id);
 
 
     res.status(404).json({
       success: false,
-      message: `Product with id ${product} is not found..!`
+      message: `Product with id ${product} is not found..!`,
+     
     })
 
 
