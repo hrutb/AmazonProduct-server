@@ -15,7 +15,7 @@
 
   app.use(cors({ 
         origin:'*', 
-         method:['GET', 'PATCH',"PUT","DELETE","POST"]
+         method:['GET','PATCH',"PUT","DELETE","POST"]
   }))
  
 
